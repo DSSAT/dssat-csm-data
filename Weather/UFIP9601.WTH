@@ -2,7 +2,7 @@
 *Data from TGG data recorder and weather staion                       
 @ INSI      LAT     LONG  ELEV   TAV   AMP REFHT WNDHT
   UFGA   29.630  -82.370    10 -99.0 -99.0   2.0   3.0
-@DATE  SRAD  TMAX  TMIN  RAIN  DEWP  WIND  PAR 
+@DATE   SRAD  TMAX  TMIN  RAIN  DEWP  WIND  PAR
 96001    2.7  20.9  18.9   0.0
 96002    6.8  27.0  17.2   0.0
 96003    6.0  16.9   4.4   0.0
